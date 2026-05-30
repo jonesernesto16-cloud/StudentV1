@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/md_background"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- ============ HEADER ============ -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardHeader"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="0dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="@color/md_primary"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingHorizontal="24dp"
+                android:paddingTop="48dp"
+                android:paddingBottom="28dp">
+
+                <!-- Icône avatar utilisateur -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardAvatar"
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    app:cardCornerRadius="16dp"
+                    app:cardBackgroundColor="#33FFFFFF"
+                    app:cardElevation="0dp"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent">
+
+                    <ImageView
+                        android:layout_width="28dp"
+                        android:layout_height="28dp"
+                        android:layout_gravity="center"
+                        android:src="@android:drawable/ic_menu_myplaces"
+                        app:tint="@color/md_on_primary" />
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Texte de bienvenue -->
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/tvWelcome"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Bienvenue"
+                    android:textSize="13sp"
+                    android:textColor="#CCFFFFFF"
+                    android:layout_marginStart="14dp"
+                    app:layout_constraintTop_toTopOf="@id/cardAvatar"
+                    app:layout_constraintStart_toEndOf="@id/cardAvatar"
+                    app:layout_constraintEnd_toStartOf="@id/btnLogout" />
+
+                <!-- Nom de l'utilisateur -->
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/tvUserName"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Utilisateur"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/md_on_primary"
+                    android:layout_marginStart="14dp"
+                    app:layout_constraintTop_toBottomOf="@id/tvWelcome"
+                    app:layout_constraintStart_toEndOf="@id/cardAvatar"
+                    app:layout_constraintEnd_toStartOf="@id/btnLogout"
+                    app:layout_constraintBottom_toBottomOf="@id/cardAvatar" />
+
+                <!-- Bouton déconnexion -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnLogout"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/btn_logout"
+                    android:textColor="@color/md_on_primary"
+                    android:textSize="12sp"
+                    app:strokeColor="@color/md_on_primary"
+                    app:cornerRadius="10dp"
+                    app:icon="@android:drawable/ic_lock_power_off"
+                    app:iconTint="@color/md_on_primary"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ============ TITRE SECTION ============ -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/tvSectionTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tableau de bord"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/md_on_surface"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="28dp"
+            app:layout_constraintTop_toBottomOf="@id/cardHeader"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/tvSectionSubtitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Vue d'ensemble de votre application"
+            android:textSize="13sp"
+            android:textColor="@color/color_text_secondary"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="4dp"
+            app:layout_constraintTop_toBottomOf="@id/tvSectionTitle"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- ============ CARTE STATISTIQUE ÉTUDIANTS ============ -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardStats"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="20dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="3dp"
+            app:cardBackgroundColor="@color/md_primary"
+            app:layout_constraintTop_toBottomOf="@id/tvSectionSubtitle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="24dp">
+
+                <!-- Icône -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardStatsIcon"
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    app:cardCornerRadius="16dp"
+                    app:cardBackgroundColor="#33FFFFFF"
+                    app:cardElevation="0dp"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent">
+
+                    <ImageView
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_gravity="center"
+                        android:src="@android:drawable/ic_menu_agenda"
+                        app:tint="@color/md_on_primary" />
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Nombre -->
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/tvStudentCount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0"
+                    android:textSize="42sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/md_on_primary"
+                    android:layout_marginStart="20dp"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/cardStatsIcon" />
+
+                <!-- Label -->
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/tvStudentLabel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/dashboard_total_students"
+                    android:textSize="14sp"
+                    android:textColor="#CCFFFFFF"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="2dp"
+                    app:layout_constraintTop_toBottomOf="@id/tvStudentCount"
+                    app:layout_constraintStart_toEndOf="@id/cardStatsIcon" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ============ TITRE ACTIONS ============ -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/tvActionsTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Actions rapides"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:textColor="@color/md_on_surface"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="28dp"
+            app:layout_constraintTop_toBottomOf="@id/cardStats"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- ============ BOUTON AJOUTER ÉTUDIANT ============ -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardAddStudent"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="16dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="@color/card_background"
+            app:strokeColor="@color/card_stroke"
+            app:strokeWidth="1dp"
+            app:layout_constraintTop_toBottomOf="@id/tvActionsTitle"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="18dp">
+
+                <!-- Icône action -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardAddIcon"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    app:cardCornerRadius="14dp"
+                    app:cardBackgroundColor="@color/md_primary_container"
+                    app:cardElevation="0dp"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:layout_gravity="center"
+                        android:src="@android:drawable/ic_input_add"
+                        app:tint="@color/md_primary" />
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Texte -->
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/tvAddTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/btn_add_student"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/md_on_surface"
+                    android:layout_marginStart="14dp"
+                    android:layout_marginEnd="8dp"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/cardAddIcon"
+                    app:layout_constraintEnd_toStartOf="@id/ivAddArrow" />
+
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/tvAddSubtitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Enregistrer un nouvel étudiant"
+                    android:textSize="12sp"
+                    android:textColor="@color/color_text_secondary"
+                    android:layout_marginStart="14dp"
+                    android:layout_marginTop="3dp"
+                    app:layout_constraintTop_toBottomOf="@id/tvAddTitle"
+                    app:layout_constraintStart_toEndOf="@id/cardAddIcon"
+                    app:layout_constraintEnd_toStartOf="@id/ivAddArrow"
+                    app:layout_constraintBottom_toBottomOf="parent" />
+
+                <!-- Flèche -->
+                <ImageView
+                    android:id="@+id/ivAddArrow"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@android:drawable/ic_media_play"
+                    app:tint="@color/color_text_secondary"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ============ BOUTON VOIR ÉTUDIANTS ============ -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardViewStudents"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="12dp"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?attr/selectableItemBackground"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="@color/card_background"
+            app:strokeColor="@color/card_stroke"
+            app:strokeWidth="1dp"
+            app:layout_constraintTop_toBottomOf="@id/cardAddStudent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="18dp">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/cardViewIcon"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    app:cardCornerRadius="14dp"
+                    app:cardBackgroundColor="@color/md_secondary_container"
+                    app:cardElevation="0dp"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent">
+
+                    <ImageView
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:layout_gravity="center"
+                        android:src="@android:drawable/ic_menu_agenda"
+                        app:tint="@color/md_secondary" />
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/tvViewTitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="@string/btn_view_students"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/md_on_surface"
+                    android:layout_marginStart="14dp"
+                    android:layout_marginEnd="8dp"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintStart_toEndOf="@id/cardViewIcon"
+                    app:layout_constraintEnd_toStartOf="@id/ivViewArrow" />
+
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/tvViewSubtitle"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Consulter la liste complète"
+                    android:textSize="12sp"
+                    android:textColor="@color/color_text_secondary"
+                    android:layout_marginStart="14dp"
+                    android:layout_marginTop="3dp"
+                    app:layout_constraintTop_toBottomOf="@id/tvViewTitle"
+                    app:layout_constraintStart_toEndOf="@id/cardViewIcon"
+                    app:layout_constraintEnd_toStartOf="@id/ivViewArrow"
+                    app:layout_constraintBottom_toBottomOf="parent" />
+
+                <ImageView
+                    android:id="@+id/ivViewArrow"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:src="@android:drawable/ic_media_play"
+                    app:tint="@color/color_text_secondary"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintBottom_toBottomOf="parent" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- ============ VERSION ============ -->
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/tvVersion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Student Manager v1.0"
+            android:textSize="12sp"
+            android:textColor="@color/color_text_secondary"
+            android:layout_marginTop="36dp"
+            android:layout_marginBottom="24dp"
+            app:layout_constraintTop_toBottomOf="@id/cardViewStudents"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

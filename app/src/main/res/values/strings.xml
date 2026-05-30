@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Student Manager</string>
+    <string name="app_slogan">Gérez vos étudiants efficacement</string>
+
+    <!-- Auth -->
+    <string name="label_nom">Nom</string>
+    <string name="label_prenom">Prénom</string>
+    <string name="label_email">Adresse email</string>
+    <string name="label_password">Mot de passe</string>
+    <string name="label_confirm_password">Confirmer le mot de passe</string>
+    <string name="btn_inscription">S\'inscrire</string>
+    <string name="btn_connexion">Se connecter</string>
+    <string name="btn_already_account">Déjà un compte ? Se connecter</string>
+    <string name="btn_no_account">Pas de compte ? S\'inscrire</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Tableau de bord</string>
+    <string name="dashboard_total_students">Étudiants inscrits</string>
+    <string name="btn_add_student">Ajouter un étudiant</string>
+    <string name="btn_view_students">Voir les étudiants</string>
+    <string name="btn_logout">Déconnexion</string>
+    <string name="dashboard_welcome">Bienvenue, %1$s !</string>
+
+    <!-- Étudiant -->
+    <string name="label_matricule">Matricule</string>
+    <string name="label_sexe">Sexe</string>
+    <string name="label_date_naissance">Date de naissance</string>
+    <string name="label_filiere">Filière</string>
+    <string name="label_niveau">Niveau</string>
+    <string name="label_telephone">Téléphone</string>
+    <string name="btn_save">Enregistrer</string>
+    <string name="btn_modify">Modifier</string>
+    <string name="btn_delete">Supprimer</string>
+    <string name="btn_cancel">Annuler</string>
+    <string name="btn_confirm">Confirmer</string>
+    <string name="title_add_student">Ajouter un étudiant</string>
+    <string name="title_edit_student">Modifier l\'étudiant</string>
+    <string name="title_student_list">Liste des étudiants</string>
+    <string name="title_student_detail">Détails de l\'étudiant</string>
+
+    <!-- Messages -->
+    <string name="msg_delete_confirm">Êtes-vous sûr de vouloir supprimer cet étudiant ?</string>
+    <string name="msg_logout_confirm">Voulez-vous vraiment vous déconnecter ?</string>
+    <string name="msg_student_added">Étudiant ajouté avec succès.</string>
+    <string name="msg_student_updated">Étudiant modifié avec succès.</string>
+    <string name="msg_student_deleted">Étudiant supprimé avec succès.</string>
+    <string name="msg_no_students">Aucun étudiant enregistré.</string>
+    <string name="msg_search_no_result">Aucun résultat pour cette recherche.</string>
+
+    <!-- Erreurs -->
+    <string name="error_field_required">Ce champ est obligatoire.</string>
+    <string name="error_email_invalid">Adresse email invalide.</string>
+    <string name="error_email_exists">Cet email est déjà utilisé.</string>
+    <string name="error_password_short">Le mot de passe doit contenir au moins 6 caractères.</string>
+    <string name="error_password_mismatch">Les mots de passe ne correspondent pas.</string>
+    <string name="error_login_failed">Email ou mot de passe incorrect.</string>
+    <string name="error_matricule_exists">Ce matricule est déjà utilisé.</string>
+    <string name="error_phone_invalid">Numéro de téléphone invalide.</string>
+
+    <!-- Listes -->
+    <string name="sexe_masculin">Masculin</string>
+    <string name="sexe_feminin">Féminin</string>
+    <string name="niveau_l1">Licence 1</string>
+    <string name="niveau_l2">Licence 2</string>
+    <string name="niveau_l3">Licence 3</string>
+    <string name="niveau_m1">Master 1</string>
+    <string name="niveau_m2">Master 2</string>
+    <string name="hint_search">Rechercher un étudiant…</string>
+
+    <!-- Accessibilité -->
+    <string name="cd_student_avatar">Avatar étudiant</string>
+    <string name="cd_app_logo">Logo Student Manager</string>
+
+</resources>
